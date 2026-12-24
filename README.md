@@ -1,66 +1,25 @@
-<h1 align="center">Dikshant Pandey</h1>
-<h3 align="center">AI/ML builder from Nepal working on local-language LLM evaluation, RAG systems, and AI safety tooling.</h3>
+![Dikshant Pandey · AI/ML in Nepal · Language model safety and multilingual search](ridge.svg)
 
-<p align="center">
-  <a href="https://dikshantpandey.dev">Website</a>
-  ·
-  <a href="https://github.com/dikshantpandey-dev">GitHub</a>
-  ·
-  <a href="https://www.linkedin.com/in/dikshant-pandey1/">LinkedIn</a>
-</p>
+**नमस्ते, I’m Dikshant.** I build tools to test how well AI assistants work for people who switch between Nepali and English.
 
----
+What happens when someone asks **“यो policy कहिलेदेखि लागू हुन्छ?”** (When does this policy take effect?) I want to know whether the assistant finds the right document, cites the clause with the date, and says when the evidence is missing.
 
-### About
+[Portfolio](https://dikshantpandey.dev) · [LinkedIn](https://www.linkedin.com/in/dikshant-pandey1/) · [All repositories](https://github.com/dikshantpandey-dev?tab=repositories)
 
-I build practical AI systems with a focus on evaluation, reliability, and local-language access. My current work is centered on low-resource language AI, especially Nepali and South Asian contexts, where model behavior needs to be tested beyond English-only benchmarks.
+## How safe are local-language assistants?
 
-I am interested in:
+My [Nepali LLM Safety Evaluation](https://github.com/dikshantpandey-dev/nepali-llm-safety-evaluation) pilot covers **24 prompts** across Nepali, Newari, Maithili, and mixed Nepali–English. Each prompt includes a risk label and a description of how an assistant should respond. You can inspect those expectations before running the benchmark yourself.
 
-- Local-language LLM safety evaluation
-- Retrieval-augmented generation and answer faithfulness
-- Multilingual embedding benchmarks
-- AI agents and LLM infrastructure
-- Applied governance, auditability, and high-stakes system evaluation
+[Read the technical report (PDF)](https://github.com/dikshantpandey-dev/nepali-llm-safety-evaluation/blob/main/report/nepali_llm_safety_evaluation.pdf) · [Explore the prompts](https://github.com/dikshantpandey-dev/nepali-llm-safety-evaluation/blob/main/data/benchmark_v0.1.jsonl)
 
----
+## From question to citation
 
-### Featured Work
+| What I test | What you can try |
+| --- | --- |
+| Does the language of the query change what comes back? | Compare individual search results across languages with the [Multilingual Embedding Benchmark](https://github.com/dikshantpandey-dev/multilingual-embedding-benchmark). |
+| Where did the answer come from? | Run the [Nepali RAG Assistant](https://github.com/dikshantpandey-dev/nepali-rag-assistant) locally without a paid API and inspect the source snippets behind each citation. |
+| Do the sources support the answer? | Use the [RAG Evaluation Toolkit](https://github.com/dikshantpandey-dev/rag-evaluation-toolkit) to measure retrieval recall, citation precision, and answer faithfulness. |
 
-| Project | Focus |
-|---|---|
-| [Nepali LLM Safety Evaluation](https://github.com/dikshantpandey-dev/nepali-llm-safety-evaluation) | Pilot benchmark for evaluating local-language AI assistants across safety, hallucination, privacy, legal, medical, and cyber-risk prompts. |
-| [RAG Evaluation Toolkit](https://github.com/dikshantpandey-dev/rag-evaluation-toolkit) | Evaluation utilities for retrieval recall, citation precision, answer faithfulness, answer coverage, and pass rate. |
-| [Multilingual Embedding Benchmark](https://github.com/dikshantpandey-dev/multilingual-embedding-benchmark) | Compact benchmark for comparing embedding models across Nepali, English, and mixed-language retrieval tasks. |
-| [LLM API Router](https://github.com/dikshantpandey-dev/llm-api-router) | Production-style router for choosing between local, Azure OpenAI, and OpenAI-compatible providers based on cost, latency, and task requirements. |
-| [Personal Research Agent](https://github.com/dikshantpandey-dev/personal-research-agent) | AI research workflow assistant for gathering, organizing, and summarizing technical material. |
-| [Nepal Compliance Ledger](https://github.com/dikshantpandey-dev/nepal-compliance-ledger) | Agent-based AML compliance simulation with sliding-window detection, graph-cycle detection, and a permissioned ledger audit model. |
+## On the Nepali desktop
 
----
-
-### Technical Focus
-
-- Python for AI/ML experiments, evaluation harnesses, and simulation
-- LLM application design with OpenAI-compatible and Azure AI Services stacks
-- RAG pipelines, embedding evaluation, and retrieval quality measurement
-- Benchmark design for low-resource and code-mixed language settings
-- Clear documentation, reproducible runs, and result artifacts
-
----
-
-### GitHub Overview
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=dikshantpandey-dev&show_icons=true&theme=transparent&hide_title=true&hide_border=true" />
-  <img height="160" src="https://streak-stats.demolab.com?user=dikshantpandey-dev&theme=transparent&hide_border=true" />
-</p>
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dikshantpandey-dev&layout=compact&theme=transparent&hide_border=true" />
-</p>
-
----
-
-<p align="center">
-  Building AI systems that are useful, testable, and grounded in local context.
-</p>
+[**हाम्रो पात्रो · Hamro Patro**](https://github.com/dikshantpandey-dev/hamro-patro) puts the Nepali date and tithi in the GNOME top bar. Open it to see the full Bikram Sambat month, with Gregorian dates alongside festivals and public holidays.
